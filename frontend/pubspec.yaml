@@ -1,0 +1,177 @@
+name: taxzilla_app
+description: "TAXZILLA WPM App"
+publish_to: "none"
+version: 1.0.37+81
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+  appflowy_popover:
+    git:
+      url: https://github.com/AppFlowy-IO/AppFlowy.git
+      path: frontend/appflowy_flutter/packages/appflowy_popover
+
+  extension_kit:
+    git:
+      url: https://github.com/redleafsofts/flutter_extension_kit.git
+      ref: 1.1.1
+
+  flutter_kit:
+    git:
+      url: https://github.com/redleafsofts/flutter_kit.git
+      ref: 1.0.16
+
+  ui_kit:
+    git:
+      url: https://github.com/redleafsofts/flutter_ui_kit.git
+      ref: 1.4.3
+
+  amplify_auth_cognito: ^2.6.0
+  amplify_authenticator: ^2.3.2
+  amplify_flutter: ^2.6.0
+  animated_text_kit: ^4.2.3
+  cached_network_image: ^3.4.1
+  cached_network_image_platform_interface: ^4.1.1
+  carousel_slider: ^5.0.0
+  collection: ^1.19.0
+  connectivity_plus: ^7.1.1
+  dio: ^5.8.0+1
+  events_emitter: ^0.6.0
+  excel: ^4.0.6
+  file_picker: ^10.3.7
+  firebase_core: ^3.11.0
+  firebase_messaging: ^15.2.2
+  fl_chart: ^1.2.0
+  flutter_animate: ^4.5.2
+  flutter_dropzone: ^4.2.1
+  flutter_heatmap_calendar: ^1.0.5
+  flutter_launcher_icons: ^0.14.3
+  flutter_layout_grid: ^2.0.7
+  flutter_svg: ^2.0.10+1
+  get: ^4.7.1
+  google_fonts: ^8.0.2
+  internet_file:
+    git:
+      url: https://github.com/redleafsofts/packages.dart.git
+      path: packages/internet_file
+  intl: ^0.20.2
+  json_annotation: ^4.11.0
+  kanban_board: ^1.0.0+2
+  lottie: ^3.3.1
+  mesh_gradient: ^1.3.8
+  meta: ^1.15.0
+  multi_dropdown: ^3.0.1
+  package_info_plus: ^9.0.1
+  path_provider: ^2.1.5
+  pdfx: ^2.8.0
+  permission_handler: ^12.0.1
+  pin_code_fields: ^8.0.1
+  pretty_dio_logger: ^1.4.0
+  qr_flutter: ^4.1.0
+  quick_actions: ^1.1.0
+  responsive_sizer: ^3.3.1
+  retrofit: ^4.9.2
+  sentry_dio: ^8.13.0
+  sentry_flutter: ^8.13.0
+  socket_io_client: ^3.0.2
+  syncfusion_flutter_calendar: ^33.1.49
+  syncfusion_flutter_core: ^33.1.49
+  syncfusion_flutter_datagrid: ^33.1.49
+  flutter_staggered_grid_view: ^0.7.0
+  uicons: ^1.0.1
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  build_runner: ^2.5.4
+  retrofit_generator: ^10.2.5
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.4
+  json_serializable: ^6.11.0
+  sentry_dart_plugin: ^3.2.1
+
+dependency_overrides:
+  archive: ^3.6.1 # Due to excel package.
+  web: ^1.1.0
+  multi_dropdown: 3.0.1 # 3.1.x imports dart:io unconditionally, breaks web build
+  path_provider_foundation: 2.5.1 # 2.6.x pulls objective_c native assets, which breaks local web runs on Windows.
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/icons/
+    - assets/icons/3d/
+    - assets/illustration/
+    - assets/images/3d/
+    - assets/images/avatar/
+    - assets/images/background/
+    - assets/images/logo/
+    - assets/images/file_types/
+    - assets/images/status/
+    - assets/lottie/blob.json
+
+  fonts:
+    - family: inter
+      fonts:
+        - asset: assets/fonts/inter/inter_thin.ttf
+          weight: 100
+        - asset: assets/fonts/inter/inter_extra_light.ttf
+          weight: 200
+        - asset: assets/fonts/inter/inter_light.ttf
+          weight: 300
+        - asset: assets/fonts/inter/inter_regular.ttf
+          weight: 400
+        - asset: assets/fonts/inter/inter_medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/inter_semi_bold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/inter_bold.ttf
+          weight: 700
+        - asset: assets/fonts/inter/inter_extra_bold.ttf
+          weight: 800
+        - asset: assets/fonts/inter/inter_black.ttf
+          weight: 900
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/images/logo/app_logo.png"
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+  windows:
+    generate: true
+    image_path: "assets/images/logo/app_logo.png"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/images/logo/app_logo.png"
+  remove_alpha_ios: true
+  image_path: "assets/images/logo/app_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo/app_logo.png"
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: "assets/images/logo/app_logo_512x512.png"
+
+sentry:
+  project: taxzilla-frontend
+  org: taxzilla
+  upload_source_context: true
+  upload_source_maps: true

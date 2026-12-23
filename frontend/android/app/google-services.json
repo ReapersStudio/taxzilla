@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "972108730405",
+    "project_id": "taxzilla7040",
+    "storage_bucket": "taxzilla7040.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972108730405:android:a2d8b2c256cc2a65bf2fcc",
+        "android_client_info": {
+          "package_name": "in.taxzilla.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASjemhu68wPRV8BczTZbccZUpEFaDfAGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

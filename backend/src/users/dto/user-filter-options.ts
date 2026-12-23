@@ -1,0 +1,16 @@
+export interface UserFilterOptions extends Record<string, any> {
+  'address.country'?: string[],
+  'address.district'?: string[],
+  'address.state'?: string[],
+  createdBy?: string[],
+  isActive?: boolean,
+  isAgent?: boolean,
+  isClient?: boolean,
+  isEmployee?: boolean,
+  isJobSeeker?: boolean,
+  isVendor?: boolean,
+  isEmailVerified?: boolean,
+  isPhoneNumberVerified?: boolean,
+  registrationStatus?: string[],
+  referredBy?: string[],
+}

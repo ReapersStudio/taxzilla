@@ -1,0 +1,27 @@
+{
+  "moduleFileExtensions": [
+    "js",
+    "json",
+    "ts"
+  ],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "moduleNameMapper": {
+    "@app/shared/(.*)": "<rootDir>/../libs/shared/src/$1",
+    "@app/shared": "<rootDir>/../libs/shared/src",
+    "@app/cognito/(.*)": "<rootDir>/../libs/cognito/src/$1",
+    "@app/cognito": "<rootDir>/../libs/cognito/src",
+    "@app/s3/(.*)": "<rootDir>/../libs/s3/src/$1",
+    "@app/s3": "<rootDir>/../libs/s3/src",
+    "@app/ses/(.*)": "<rootDir>/../libs/ses/src/$1",
+    "@app/ses": "<rootDir>/../libs/ses/src",
+    "@app/sns/(.*)": "<rootDir>/../libs/sns/src/$1",
+    "@app/sns": "<rootDir>/../libs/sns/src",
+    "@app/firebase/(.*)": "<rootDir>/../libs/firebase/src/$1",
+    "@app/firebase": "<rootDir>/../libs/firebase/src"
+  }
+}

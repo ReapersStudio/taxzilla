@@ -1,0 +1,9 @@
+# Local credentials
+.env
+.env.*
+!.env.sample
+!.env.example
+!.env.template
+.npmrc
+*.keystore
+*.jks

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="512" height="512" x="0" y="0" viewBox="0 0 682.667 682.667"
+    style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><defs><clipPath id="a" clipPathUnits="userSpaceOnUse">
+    <path d="M0 512h512V0H0Z" fill="#000000" opacity="1" data-original="#000000" class="">
+
+    </path>
+</clipPath>
+</defs>
+    <g clip-path="url(#a)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)"><path d="M0 0c0-53.998-43.773-97.771-97.771-97.771S-195.543-53.998-195.543 0s43.774 97.771 97.772 97.771C-43.773 97.771 0 53.998 0 0" style="fill-opacity:1;fill-rule:nonzero;stroke:none" transform="translate(353.772 255.478)" fill="#85c041" data-original="#a4fcc4" class="" opacity="1"></path>
+        <path
+            d="M0 0c0-26.514 21.494-48.008 48.007-48.008h184.825c26.513 0 48.007 21.494 48.007 48.008v21.992H0Z"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(115.58 58.008)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+        <path d="M0 0h23.745"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(244.127 45)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+        <path
+            d="M0 0c0 26.514-21.494 48.007-48.008 48.007h-184.824c-26.514 0-48.007-21.493-48.007-48.007v-23.035H0Z"
+            style="fill-opacity:1;fill-rule:nonzero;stroke:none"
+            transform="translate(396.42 453.993)" fill="#85c041" data-original="#a4fcc4" class=""
+            opacity="1"></path>
+        <path
+            d="M0 0v21.993C0 48.506-21.494 70-48.008 70h-184.824c-26.514 0-48.007-21.494-48.007-48.007V-352H0Z"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(396.42 432)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+        <path d="M0 0h70.596"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(195.787 466)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+        <path d="M0 0h7.66"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(308.553 466)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+        <path d="m0 0 17.873-18.383 24.254 35.234"
+            style="stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+            transform="translate(234.936 256.245)" fill="none" stroke="#753c8d" stroke-width="20"
+            stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+            stroke-dasharray="none" stroke-opacity="" data-original="#020288" opacity="1"
+            class=""></path>
+</g>
+</g>
+</svg>

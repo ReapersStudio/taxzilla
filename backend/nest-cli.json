@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true
+  },
+  "projects": {
+    "shared": {
+      "type": "library",
+      "root": "libs/shared",
+      "entryFile": "index",
+      "sourceRoot": "libs/shared/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/shared/tsconfig.lib.json"
+      }
+    },
+    "cognito": {
+      "type": "library",
+      "root": "libs/cognito",
+      "entryFile": "index",
+      "sourceRoot": "libs/cognito/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/cognito/tsconfig.lib.json"
+      }
+    },
+    "s3": {
+      "type": "library",
+      "root": "libs/s3",
+      "entryFile": "index",
+      "sourceRoot": "libs/s3/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/s3/tsconfig.lib.json"
+      }
+    },
+    "ses": {
+      "type": "library",
+      "root": "libs/ses",
+      "entryFile": "index",
+      "sourceRoot": "libs/ses/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/ses/tsconfig.lib.json"
+      }
+    },
+    "sns": {
+      "type": "library",
+      "root": "libs/sns",
+      "entryFile": "index",
+      "sourceRoot": "libs/sns/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/sns/tsconfig.lib.json"
+      }
+    },
+    "firebase": {
+      "type": "library",
+      "root": "libs/firebase",
+      "entryFile": "index",
+      "sourceRoot": "libs/firebase/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/firebase/tsconfig.lib.json"
+      }
+    }
+  }
+}

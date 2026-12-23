@@ -1,0 +1,73 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2021",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "strictPropertyInitialization": false,
+    "noImplicitAny": true,
+    "strictBindCallApply": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+
+    "paths": {
+      "src/*": [
+        "./src/*"
+      ],
+      "libs/*": [
+        "./libs/*"
+      ],
+      "@app/shared": [
+        "./libs/shared/src"
+      ],
+      "@app/shared/*": [
+        "./libs/shared/src/*"
+      ],
+      "@app/cognito": [
+        "./libs/cognito/src"
+      ],
+      "@app/cognito/*": [
+        "./libs/cognito/src/*"
+      ],
+      "@app/s3": [
+        "./libs/s3/src"
+      ],
+      "@app/s3/*": [
+        "./libs/s3/src/*"
+      ],
+      "@app/ses": [
+        "./libs/ses/src"
+      ],
+      "@app/ses/*": [
+        "./libs/ses/src/*"
+      ],
+      "@app/sns": [
+        "./libs/sns/src"
+      ],
+      "@app/sns/*": [
+        "./libs/sns/src/*"
+      ],
+      "@app/firebase": [
+        "./libs/firebase/src"
+      ],
+      "@app/firebase/*": [
+        "./libs/firebase/src/*"
+      ]
+    },
+
+    "inlineSources": true,
+
+    // Set `sourceRoot` to  "/" to strip the build path prefix
+    // from generated source code references.
+    // This improves issue grouping in Sentry.
+    "sourceRoot": "/"
+  }
+}
